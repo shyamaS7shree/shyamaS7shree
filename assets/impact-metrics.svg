@@ -19,17 +19,17 @@
     </linearGradient>
     <clipPath id="b1"><rect x="20" y="118" width="142" height="4.5" rx="2.25"/></clipPath>
     <clipPath id="b2"><rect x="20" y="118" width="156" height="4.5" rx="2.25"/></clipPath>
-    <clipPath id="b3"><rect x="20" y="118" width="194" height="4.5" rx="2.25"/></clipPath>
+    <clipPath id="b3"><rect x="20" y="118" width="164" height="4.5" rx="2.25"/></clipPath>
     <clipPath id="b4"><rect x="20" y="118" width="152" height="4.5" rx="2.25"/></clipPath>
   </defs>
 
-  <!-- Card 1: Report Processing Speed (Warm Amber) -->
+  <!-- Card 1: Production Experience (Warm Amber) -->
   <g transform="translate(0, 8)">
     <rect width="236" height="140" rx="14" fill="url(#cardBg)" stroke="#232838" stroke-width="1.2"/>
     <rect x="0" y="0" width="236" height="2.5" rx="1.25" fill="url(#amberBar)"/>
-    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">REPORT PROCESSING</text>
-    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="38" font-weight="800" fill="#FFA574">45%<tspan font-size="16" font-weight="600" fill="#FCD3A8"> faster</tspan></text>
-    <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">WBSEDCL enterprise workflows</text>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">PRODUCTION ROLE</text>
+    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="36" font-weight="800" fill="#FFA574">1.8+<tspan font-size="16" font-weight="600" fill="#FCD3A8"> yrs</tspan></text>
+    <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">Full-stack enterprise delivery</text>
     <rect x="20" y="118" width="196" height="4.5" rx="2.25" fill="#1E2333"/>
     <rect x="20" y="118" width="142" height="4.5" rx="2.25" fill="url(#amberBar)"/>
     <g clip-path="url(#b1)">
@@ -39,13 +39,13 @@
     </g>
   </g>
 
-  <!-- Card 2: SQL Query Performance (Cool Indigo) -->
+  <!-- Card 2: Public Codebase (Cool Indigo) -->
   <g transform="translate(254, 8)">
     <rect width="236" height="140" rx="14" fill="url(#cardBg)" stroke="#232838" stroke-width="1.2"/>
     <rect x="0" y="0" width="236" height="2.5" rx="1.25" fill="url(#indigoBar)"/>
-    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">SQL OPTIMIZATION</text>
-    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="38" font-weight="800" fill="#A5B4FC">50%<tspan font-size="16" font-weight="600" fill="#C7D2FE"> boost</tspan></text>
-    <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">Query speed &amp; index tuning</text>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">PUBLIC CODEBASE</text>
+    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="36" font-weight="800" fill="#A5B4FC">13<tspan font-size="16" font-weight="600" fill="#C7D2FE"> repos</tspan></text>
+    <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">Web apps, APIs &amp; practice</text>
     <rect x="20" y="118" width="196" height="4.5" rx="2.25" fill="#1E2333"/>
     <rect x="20" y="118" width="156" height="4.5" rx="2.25" fill="url(#indigoBar)"/>
     <g clip-path="url(#b2)">
@@ -55,28 +55,28 @@
     </g>
   </g>
 
-  <!-- Card 3: System Reliability (Warm Amber) -->
+  <!-- Card 3: Enterprise Work (Warm Amber) -->
   <g transform="translate(508, 8)">
     <rect width="236" height="140" rx="14" fill="url(#cardBg)" stroke="#232838" stroke-width="1.2"/>
     <rect x="0" y="0" width="236" height="2.5" rx="1.25" fill="url(#amberBar)"/>
-    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">SYSTEM RELIABILITY</text>
-    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="38" font-weight="800" fill="#F4F6FB">99.9%<tspan font-size="15" font-weight="600" fill="#FCD3A8"> up</tspan></text>
-    <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">70+ daily enterprise txns</text>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">ENTERPRISE WORK</text>
+    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="36" font-weight="800" fill="#F4F6FB">70+<tspan font-size="15" font-weight="600" fill="#FCD3A8"> clients</tspan></text>
+    <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">Active Workboard RBAC users</text>
     <rect x="20" y="118" width="196" height="4.5" rx="2.25" fill="#1E2333"/>
-    <rect x="20" y="118" width="194" height="4.5" rx="2.25" fill="url(#amberBar)"/>
+    <rect x="20" y="118" width="164" height="4.5" rx="2.25" fill="url(#amberBar)"/>
     <g clip-path="url(#b3)">
       <rect x="-30" y="118" width="46" height="4.5" fill="url(#barShine)">
-        <animate attributeName="x" values="-30;230" dur="3s" begin="1s" repeatCount="indefinite"/>
+        <animate attributeName="x" values="-30;205" dur="3s" begin="1s" repeatCount="indefinite"/>
       </rect>
     </g>
   </g>
 
-  <!-- Card 4: Algorithmic Edge (Cool Indigo) -->
+  <!-- Card 4: Problem Solving (Cool Indigo) -->
   <g transform="translate(762, 8)">
     <rect width="238" height="140" rx="14" fill="url(#cardBg)" stroke="#232838" stroke-width="1.2"/>
     <rect x="0" y="0" width="238" height="2.5" rx="1.25" fill="url(#indigoBar)"/>
-    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">ALGORITHMIC EDGE</text>
-    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="38" font-weight="800" fill="#F4F6FB">150+<tspan font-size="16" font-weight="600" fill="#A5B4FC"> DSA</tspan></text>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">PROBLEM SOLVING</text>
+    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="36" font-weight="800" fill="#F4F6FB">150+<tspan font-size="16" font-weight="600" fill="#A5B4FC"> DSA</tspan></text>
     <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">LeetCode &amp; CodeChef solved</text>
     <rect x="20" y="118" width="198" height="4.5" rx="2.25" fill="#1E2333"/>
     <rect x="20" y="118" width="152" height="4.5" rx="2.25" fill="url(#indigoBar)"/>

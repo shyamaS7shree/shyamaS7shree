@@ -246,7 +246,7 @@
 
       <!-- Value Proposition Subtitle -->
       <text x="2" y="200" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="14" fill="#98A2B8">Building scalable enterprise platforms, secure REST APIs &amp; automated cloud workflows</text>
-      <text x="2" y="220" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="14" fill="#98A2B8">that deliver measurable performance, uptime, and business impact.</text>
+      <text x="2" y="220" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="14" fill="#98A2B8">focused on clean architecture, reliable APIs, and smooth user experiences.</text>
 
       <!-- Bottom Quick Highlights Strip -->
       <g transform="translate(0, 238)">
@@ -254,10 +254,10 @@
         <text x="71" y="18" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FCD3A8">1.8+ Yrs Experience</text>
 
         <rect x="152" y="0" width="144" height="28" rx="8" fill="#131622" stroke="#272D40"/>
-        <text x="224" y="18" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D6DCEB">15+ Projects Shipped</text>
+        <text x="224" y="18" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D6DCEB">13+ Public Repos</text>
 
         <rect x="306" y="0" width="166" height="28" rx="8" fill="#131622" stroke="#272D40"/>
-        <text x="389" y="18" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D6DCEB">99.9% Production Uptime</text>
+        <text x="389" y="18" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D6DCEB">Full-Stack &amp; Cloud</text>
       </g>
     </g>
 

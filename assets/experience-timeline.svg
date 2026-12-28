@@ -42,9 +42,9 @@
     <rect x="774" y="13" width="172" height="24" rx="12" fill="#F97338" fill-opacity="0.14" stroke="#F97338" stroke-opacity="0.38"/>
     <text x="860" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FCD3A8">APR 2025 – PRESENT</text>
 
-    <text x="100" y="54" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12.2" fill="#C4CCE0">• Led WBSEDCL enterprise platform (Next.js, ASP.NET Core, Flutter) — cut report processing time by <tspan fill="#FCD3A8" font-weight="700">45%</tspan></text>
-    <text x="100" y="76" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12.2" fill="#C4CCE0">• Engineered Workboard REST APIs &amp; SQL workflows — <tspan fill="#A5B4FC" font-weight="700">+30% throughput</tspan>, <tspan fill="#F4F6FB" font-weight="600">70+ daily transactions</tspan></text>
-    <text x="100" y="98" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12.2" fill="#C4CCE0">• Refactored SQL Server queries &amp; indexing — <tspan fill="#FCD3A8" font-weight="700">50% faster execution</tspan> with <tspan fill="#A5B4FC" font-weight="700">99.9% uptime</tspan></text>
+    <text x="100" y="54" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12.2" fill="#C4CCE0">• Led WBSEDCL enterprise platform (Next.js, ASP.NET Core, Flutter) — automated dashboards &amp; reporting</text>
+    <text x="100" y="76" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12.2" fill="#C4CCE0">• Engineered Workboard REST APIs &amp; RBAC workflows serving <tspan fill="#F4F6FB" font-weight="600">70+ active enterprise clients</tspan></text>
+    <text x="100" y="98" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12.2" fill="#C4CCE0">• Refactored SQL Server queries &amp; indexing for smoother, more reliable daily operations</text>
   </g>
 
   <!-- Entry 2: Bit Pastel -->
@@ -53,7 +53,7 @@
     <rect x="78" y="0" width="890" height="62" rx="14" fill="url(#tlCard)" stroke="#232838" stroke-width="1.2"/>
     <text x="100" y="26" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="15" font-weight="700" fill="#F4F6FB">Software Developer (Trainee) <tspan fill="#6E7891" font-weight="400">—</tspan> <tspan fill="#A5B4FC">Bit Pastel</tspan></text>
     <text x="946" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#8C96AD">MAR 2025 – APR 2025</text>
-    <text x="100" y="46" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#B5BED4">Built a full-featured Library Management System (PHP &amp; React.js) with secure auth &amp; 50+ validated test datasets.</text>
+    <text x="100" y="46" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#B5BED4">Built a full-featured Library Management System (PHP &amp; React.js) with secure auth &amp; structured CRUD validation.</text>
   </g>
 
   <!-- Entry 3: Education -->

@@ -69,7 +69,7 @@
 
       <!-- Impact Highlight Pill -->
       <rect x="0" y="182" width="336" height="30" rx="8" fill="#20191B" stroke="#56382E" stroke-width="1"/>
-      <text x="168" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FCD3A8">12+ HRS/WK SAVED  &#8226;  +40% EFFICIENCY</text>
+      <text x="168" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FCD3A8">4 RBAC ROLES  &#8226;  70+ ACTIVE CLIENTS</text>
 
       <!-- Tech Stack Line -->
       <text x="0" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#98A2B8">Next.js  &#8226;  Tailwind CSS  &#8226;  ASP.NET Core  &#8226;  SQL Server</text>

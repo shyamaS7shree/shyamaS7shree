@@ -41,7 +41,7 @@
 
 <br />
 
-## ✦ Impact at a Glance
+## ✦ Highlights at a Glance
 
 <div align="center">
   <img src="./assets/impact-metrics.svg" alt="Engineering Impact Metrics" width="100%" />
@@ -55,7 +55,7 @@ Software Engineer with **1.8+ years of production experience** designing, buildi
 
 <p>
 <img src="./assets/icon-layers.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;&nbsp;<strong>Enterprise Delivery:</strong> Led end-to-end development for <strong>WBSEDCL</strong> dashboards, automated 24/7 notification pipelines, and <strong>Workboard</strong> RBAC portals serving <strong>70+ active clients</strong>.<br /><br />
-<img src="./assets/icon-gauge.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;&nbsp;<strong>Performance Engineering:</strong> Cut report processing time by <strong>45%</strong>, boosted SQL Server query execution speed by <strong>50%</strong>, and improved API throughput by <strong>30%</strong> at <strong>99.9% uptime</strong>.<br /><br />
+<img src="./assets/icon-gauge.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;&nbsp;<strong>Performance &amp; Reliability:</strong> Focused on cleaner <strong>SQL Server</strong> indexing, efficient <strong>REST API</strong> design, and reliable reporting workflows for day-to-day enterprise operations.<br /><br />
 <img src="./assets/icon-cloud.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;&nbsp;<strong>Cloud &amp; Reliability:</strong> Containerizing services with <strong>Docker &amp; Kubernetes</strong>, deploying CI/CD workflows with <strong>GitHub Actions</strong> and <strong>Microsoft Azure</strong>.<br /><br />
 <img src="./assets/icon-code.svg" width="22" height="22" align="absmiddle" alt="" />&nbsp;&nbsp;<strong>Strong Foundations:</strong> Solved <strong>150+ algorithmic DSA problems</strong> across LeetCode and CodeChef with a focus on clean, maintainable, business-driven code.
 </p>

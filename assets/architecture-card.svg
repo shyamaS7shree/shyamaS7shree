@@ -72,7 +72,7 @@
     <text x="16" y="72" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• ASP.NET Core (C#)</text>
     <text x="16" y="94" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• Node.js &amp; Express</text>
     <text x="16" y="116" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• REST, JWT &amp; RBAC</text>
-    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8C96AD">SECURE • &lt;50MS LATENCY</text>
+    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8C96AD">SECURE • RESTFUL APIS</text>
   </g>
 
   <!-- Node 3: Data Layer (Amber) -->
@@ -87,7 +87,7 @@
     <text x="16" y="72" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• SQL Server &amp; T-SQL</text>
     <text x="16" y="94" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• PostgreSQL &amp; MySQL</text>
     <text x="16" y="116" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• Supabase &amp; Prisma</text>
-    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8C96AD">INDEXED • +50% SPEED</text>
+    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8C96AD">INDEXED • RELATIONAL</text>
   </g>
 
   <!-- Node 4: Cloud & DevOps (Indigo) -->
@@ -102,6 +102,6 @@
     <text x="16" y="72" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• Microsoft Azure</text>
     <text x="16" y="94" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• Docker &amp; Kubernetes</text>
     <text x="16" y="116" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• GitHub Actions CI/CD</text>
-    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8C96AD">AUTOMATED • 99.9% SLA</text>
+    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8C96AD">AUTOMATED • SCALABLE</text>
   </g>
 </svg>

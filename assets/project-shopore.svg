@@ -69,7 +69,7 @@
 
       <!-- Impact Highlight Pill -->
       <rect x="0" y="182" width="336" height="30" rx="8" fill="#181C2C" stroke="#333D61" stroke-width="1"/>
-      <text x="168" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F8">99.9% EMAIL DELIVERY  &#8226;  +20% RETENTION</text>
+      <text x="168" y="201" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E2E8F8">RAZORPAY CHECKOUT  &#8226;  AUTO RECEIPTS</text>
 
       <!-- Tech Stack Line -->
       <text x="0" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#98A2B8">Next.js  &#8226;  ASP.NET Core  &#8226;  Supabase  &#8226;  Razorpay  &#8226;  Resend</text>
