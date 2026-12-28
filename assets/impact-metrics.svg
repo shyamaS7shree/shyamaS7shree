@@ -44,7 +44,7 @@
     <rect width="236" height="140" rx="14" fill="url(#cardBg)" stroke="#232838" stroke-width="1.2"/>
     <rect x="0" y="0" width="236" height="2.5" rx="1.25" fill="url(#indigoBar)"/>
     <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">PUBLIC CODEBASE</text>
-    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="36" font-weight="800" fill="#A5B4FC">7<tspan font-size="16" font-weight="600" fill="#C7D2FE"> repos</tspan></text>
+    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="36" font-weight="800" fill="#A5B4FC">7+<tspan font-size="16" font-weight="600" fill="#C7D2FE"> repos</tspan></text>
     <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">Web apps, APIs &amp; practice</text>
     <rect x="20" y="118" width="196" height="4.5" rx="2.25" fill="#1E2333"/>
     <rect x="20" y="118" width="156" height="4.5" rx="2.25" fill="url(#indigoBar)"/>
