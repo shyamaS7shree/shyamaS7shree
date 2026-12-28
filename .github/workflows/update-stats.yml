@@ -31,10 +31,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-stats.svg assets/top-langs.svg
+          git add assets/github-stats.svg assets/top-langs.svg assets/hero-banner.svg assets/impact-metrics.svg README.md
           if git diff --cached --quiet; then
             echo "No stats changes to commit."
             exit 0
           fi
-          git commit -m "chore: refresh GitHub stats SVGs"
+          git commit -m "chore: auto-refresh GitHub stats & repo count"
           git push

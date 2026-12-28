@@ -87,7 +87,7 @@ async function fetchViaGraphQL() {
       user(login: $login) {
         name
         followers { totalCount }
-        repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
+        repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
           totalCount
           nodes {
             name
@@ -396,6 +396,61 @@ ${legend}
 `;
 }
 
+function updateFileIfChanged(filePath, nextContent) {
+  const prevContent = fs.existsSync(filePath) ? fs.readFileSync(filePath, 'utf8') : null;
+  if (prevContent === nextContent) return false;
+  fs.writeFileSync(filePath, nextContent, 'utf8');
+  return true;
+}
+
+function syncStaticSvgsAndCacheBust(repoCount, changedFiles) {
+  // 1. Update hero-banner.svg public repo pill
+  const heroPath = path.join(OUT_DIR, 'hero-banner.svg');
+  if (fs.existsSync(heroPath)) {
+    const prev = fs.readFileSync(heroPath, 'utf8');
+    const next = prev.replace(
+      /(<text[^>]*>)\d+\+?\s+Public Repos(<\/text>)/,
+      `$1${repoCount} Public Repos$2`
+    );
+    if (updateFileIfChanged(heroPath, next)) {
+      changedFiles.add('hero-banner.svg');
+    }
+  }
+
+  // 2. Update impact-metrics.svg public repo card
+  const impactPath = path.join(OUT_DIR, 'impact-metrics.svg');
+  if (fs.existsSync(impactPath)) {
+    const prev = fs.readFileSync(impactPath, 'utf8');
+    const next = prev.replace(
+      /(<text[^>]*>)\d+\+?(<tspan[^>]*>\s*repos<\/tspan><\/text>)/,
+      `$1${repoCount}$2`
+    );
+    if (updateFileIfChanged(impactPath, next)) {
+      changedFiles.add('impact-metrics.svg');
+    }
+  }
+
+  // 3. Bump ?v=N cache-buster in README.md only for SVGs that actually changed
+  if (changedFiles.size > 0) {
+    const readmePath = path.resolve(process.cwd(), 'README.md');
+    if (fs.existsSync(readmePath)) {
+      let readme = fs.readFileSync(readmePath, 'utf8');
+      const original = readme;
+      for (const fileName of changedFiles) {
+        const escaped = fileName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const re = new RegExp(`(\\./assets/${escaped})(?:\\?v=(\\d+))?`, 'g');
+        readme = readme.replace(re, (_, base, ver) => {
+          const nextVer = ver ? Number(ver) + 1 : 2;
+          return `${base}?v=${nextVer}`;
+        });
+      }
+      if (readme !== original) {
+        fs.writeFileSync(readmePath, readme, 'utf8');
+      }
+    }
+  }
+}
+
 async function main() {
   fs.mkdirSync(OUT_DIR, { recursive: true });
   let stats;
@@ -415,10 +470,17 @@ async function main() {
   const statsSvg = buildStatsSvg(stats);
   const topLangsSvg = buildTopLangsSvg(stats);
 
-  fs.writeFileSync(path.join(OUT_DIR, 'github-stats.svg'), statsSvg, 'utf8');
-  fs.writeFileSync(path.join(OUT_DIR, 'top-langs.svg'), topLangsSvg, 'utf8');
+  const changedFiles = new Set();
+  if (updateFileIfChanged(path.join(OUT_DIR, 'github-stats.svg'), statsSvg)) {
+    changedFiles.add('github-stats.svg');
+  }
+  if (updateFileIfChanged(path.join(OUT_DIR, 'top-langs.svg'), topLangsSvg)) {
+    changedFiles.add('top-langs.svg');
+  }
 
-  console.log('Generated assets/github-stats.svg and assets/top-langs.svg');
+  syncStaticSvgsAndCacheBust(stats.repos, changedFiles);
+
+  console.log('Changed SVG files:', [...changedFiles]);
   console.log({
     stars: stats.stars,
     commits: stats.commits,

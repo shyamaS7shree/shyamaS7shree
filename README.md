@@ -6,7 +6,7 @@
 <div align="center">
 
 <a href="https://shyamashree-das.vercel.app/" target="_blank">
-  <img src="./assets/hero-banner.svg?v=3" alt="Shyamashree Das — Full-Stack Software Engineer" width="100%" />
+  <img src="./assets/hero-banner.svg?v=4" alt="Shyamashree Das — Full-Stack Software Engineer" width="100%" />
 </a>
 
 <br /><br />
@@ -44,7 +44,7 @@
 ## ✦ Highlights at a Glance
 
 <div align="center">
-  <img src="./assets/impact-metrics.svg?v=3" alt="Engineering Impact Metrics" width="100%" />
+  <img src="./assets/impact-metrics.svg?v=4" alt="Engineering Impact Metrics" width="100%" />
 </div>
 
 <br />
