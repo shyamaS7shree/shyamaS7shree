@@ -6,7 +6,7 @@
 <div align="center">
 
 <a href="https://shyamashree-das.vercel.app/" target="_blank">
-  <img src="./assets/hero-banner.svg" alt="Shyamashree Das — Full-Stack Software Engineer" width="100%" />
+  <img src="./assets/hero-banner.svg?v=2" alt="Shyamashree Das — Full-Stack Software Engineer" width="100%" />
 </a>
 
 <br /><br />
@@ -44,7 +44,7 @@
 ## ✦ Highlights at a Glance
 
 <div align="center">
-  <img src="./assets/impact-metrics.svg" alt="Engineering Impact Metrics" width="100%" />
+  <img src="./assets/impact-metrics.svg?v=2" alt="Engineering Impact Metrics" width="100%" />
 </div>
 
 <br />
@@ -238,10 +238,10 @@ Software Engineer with **1.8+ years of production experience** designing, buildi
 <div align="center">
 
 <a href="https://github.com/shyamaS7shree">
-  <img height="180" src="./assets/github-stats.svg" alt="Shyamashree's GitHub Stats" />
+  <img height="180" src="./assets/github-stats.svg?v=2" alt="Shyamashree's GitHub Stats" />
 </a>
 <a href="https://github.com/shyamaS7shree">
-  <img height="180" src="./assets/top-langs.svg" alt="Top Languages" />
+  <img height="180" src="./assets/top-langs.svg?v=2" alt="Top Languages" />
 </a>
 
 <br /><br />
