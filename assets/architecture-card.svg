@@ -1,0 +1,107 @@
+<svg width="1000" height="236" viewBox="0 0 1000 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Full-Stack Engineering Architecture">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1000" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0D14"/>
+      <stop offset="100%" stop-color="#10131E"/>
+    </linearGradient>
+    <filter id="dotGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="archGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="234" rx="16" fill="url(#archBg)" stroke="#232838" stroke-width="1.2"/>
+  <rect x="1" y="1" width="998" height="234" rx="16" fill="url(#archGrid)"/>
+
+  <!-- Header Label -->
+  <text x="32" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FFA574" letter-spacing="1.4">SYSTEM ARCHITECTURE &amp; DELIVERY FLOW</text>
+  <circle cx="950" cy="30" r="3.2" fill="#6EE7B7">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="938" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#A7F3D0">END-TO-END</text>
+
+  <!-- Connecting Pipeline Tracks -->
+  <line x1="234" y1="128" x2="274" y2="128" stroke="#282E42" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="478" y1="128" x2="518" y2="128" stroke="#282E42" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="722" y1="128" x2="762" y2="128" stroke="#282E42" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <!-- Animated Traveling Data Packets (Unified Amber -> Indigo Flow) -->
+  <circle r="4" cy="128" fill="#FFA574" filter="url(#dotGlow)">
+    <animate attributeName="cx" values="234;274" dur="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4" cy="128" fill="#FCD3A8" filter="url(#dotGlow)">
+    <animate attributeName="cx" values="478;518" dur="1.5s" begin="0.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.5s" begin="0.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4" cy="128" fill="#818CF8" filter="url(#dotGlow)">
+    <animate attributeName="cx" values="722;762" dur="1.5s" begin="1s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.85;1" dur="1.5s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 1: Frontend (Amber) -->
+  <g transform="translate(30, 56)">
+    <rect width="204" height="146" rx="14" fill="#131622" stroke="#F97338" stroke-opacity="0.38" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.28;0.75;0.28" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="16" y="16" width="38" height="22" rx="6" fill="#F97338" fill-opacity="0.16"/>
+    <text x="35" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFA574">01</text>
+    <text x="64" y="31" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F4F6FB">Client &amp; UI</text>
+    <line x1="16" y1="48" x2="188" y2="48" stroke="#232838"/>
+    <text x="16" y="72" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• Next.js &amp; React.js</text>
+    <text x="16" y="94" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• TypeScript &amp; Tailwind</text>
+    <text x="16" y="116" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• Dynamic Dashboards</text>
+    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8C96AD">RESPONSIVE • ACCESSIBLE</text>
+  </g>
+
+  <!-- Node 2: Backend & APIs (Indigo) -->
+  <g transform="translate(274, 56)">
+    <rect width="204" height="146" rx="14" fill="#131622" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.28;0.75;0.28" dur="4s" begin="1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="16" y="16" width="38" height="22" rx="6" fill="#6366F1" fill-opacity="0.2"/>
+    <text x="35" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#A5B4FC">02</text>
+    <text x="64" y="31" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F4F6FB">API &amp; Logic</text>
+    <line x1="16" y1="48" x2="188" y2="48" stroke="#232838"/>
+    <text x="16" y="72" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• ASP.NET Core (C#)</text>
+    <text x="16" y="94" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• Node.js &amp; Express</text>
+    <text x="16" y="116" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• REST, JWT &amp; RBAC</text>
+    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8C96AD">SECURE • &lt;50MS LATENCY</text>
+  </g>
+
+  <!-- Node 3: Data Layer (Amber) -->
+  <g transform="translate(518, 56)">
+    <rect width="204" height="146" rx="14" fill="#131622" stroke="#F97338" stroke-opacity="0.38" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.28;0.75;0.28" dur="4s" begin="2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="16" y="16" width="38" height="22" rx="6" fill="#F97338" fill-opacity="0.16"/>
+    <text x="35" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FFA574">03</text>
+    <text x="64" y="31" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F4F6FB">Data Layer</text>
+    <line x1="16" y1="48" x2="188" y2="48" stroke="#232838"/>
+    <text x="16" y="72" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• SQL Server &amp; T-SQL</text>
+    <text x="16" y="94" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• PostgreSQL &amp; MySQL</text>
+    <text x="16" y="116" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• Supabase &amp; Prisma</text>
+    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8C96AD">INDEXED • +50% SPEED</text>
+  </g>
+
+  <!-- Node 4: Cloud & DevOps (Indigo) -->
+  <g transform="translate(762, 56)">
+    <rect width="208" height="146" rx="14" fill="#131622" stroke="#818CF8" stroke-opacity="0.38" stroke-width="1.2">
+      <animate attributeName="stroke-opacity" values="0.28;0.75;0.28" dur="4s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="16" y="16" width="38" height="22" rx="6" fill="#6366F1" fill-opacity="0.2"/>
+    <text x="35" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#A5B4FC">04</text>
+    <text x="64" y="31" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F4F6FB">Cloud &amp; CI/CD</text>
+    <line x1="16" y1="48" x2="192" y2="48" stroke="#232838"/>
+    <text x="16" y="72" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• Microsoft Azure</text>
+    <text x="16" y="94" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• Docker &amp; Kubernetes</text>
+    <text x="16" y="116" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#C4CCE0">• GitHub Actions CI/CD</text>
+    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8C96AD">AUTOMATED • 99.9% SLA</text>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+<svg width="1000" height="316" viewBox="0 0 1000 316" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Career Experience Timeline">
+  <defs>
+    <linearGradient id="tlLine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F97338"/>
+      <stop offset="55%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="tlPulse" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCD3A8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFA574" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tlCard" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#131622"/>
+      <stop offset="100%" stop-color="#0D0F18"/>
+    </linearGradient>
+    <clipPath id="trackClip">
+      <rect x="43.5" y="42" width="3" height="222" rx="1.5"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="314" rx="16" fill="#0B0D14" stroke="#232838" stroke-width="1.2"/>
+
+  <!-- Vertical Animated Spine -->
+  <rect x="43.5" y="42" width="3" height="222" rx="1.5" fill="url(#tlLine)" opacity="0.4"/>
+  <g clip-path="url(#trackClip)">
+    <rect x="43.5" y="0" width="3" height="72" fill="url(#tlPulse)">
+      <animate attributeName="y" values="-40;280" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Entry 1: RS Consultancy (Current) -->
+  <g transform="translate(0, 24)">
+    <circle cx="45" cy="24" r="9" fill="#F97338" fill-opacity="0.22">
+      <animate attributeName="r" values="9;16;9" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.1;0.9" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="45" cy="24" r="5.5" fill="#F97338" stroke="#0B0D14" stroke-width="2"/>
+
+    <rect x="78" y="0" width="890" height="122" rx="14" fill="url(#tlCard)" stroke="#F97338" stroke-opacity="0.38" stroke-width="1.2"/>
+    <text x="100" y="29" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="16" font-weight="700" fill="#F4F6FB">Software Engineer <tspan fill="#6E7891" font-weight="400">—</tspan> <tspan fill="#FFA574">RS Consultancy</tspan></text>
+    <rect x="774" y="13" width="172" height="24" rx="12" fill="#F97338" fill-opacity="0.14" stroke="#F97338" stroke-opacity="0.38"/>
+    <text x="860" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FCD3A8">APR 2025 – PRESENT</text>
+
+    <text x="100" y="54" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12.2" fill="#C4CCE0">• Led WBSEDCL enterprise platform (Next.js, ASP.NET Core, Flutter) — cut report processing time by <tspan fill="#FCD3A8" font-weight="700">45%</tspan></text>
+    <text x="100" y="76" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12.2" fill="#C4CCE0">• Engineered Workboard REST APIs &amp; SQL workflows — <tspan fill="#A5B4FC" font-weight="700">+30% throughput</tspan>, <tspan fill="#F4F6FB" font-weight="600">70+ daily transactions</tspan></text>
+    <text x="100" y="98" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12.2" fill="#C4CCE0">• Refactored SQL Server queries &amp; indexing — <tspan fill="#FCD3A8" font-weight="700">50% faster execution</tspan> with <tspan fill="#A5B4FC" font-weight="700">99.9% uptime</tspan></text>
+  </g>
+
+  <!-- Entry 2: Bit Pastel -->
+  <g transform="translate(0, 162)">
+    <circle cx="45" cy="24" r="5.5" fill="#818CF8" stroke="#0B0D14" stroke-width="2"/>
+    <rect x="78" y="0" width="890" height="62" rx="14" fill="url(#tlCard)" stroke="#232838" stroke-width="1.2"/>
+    <text x="100" y="26" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="15" font-weight="700" fill="#F4F6FB">Software Developer (Trainee) <tspan fill="#6E7891" font-weight="400">—</tspan> <tspan fill="#A5B4FC">Bit Pastel</tspan></text>
+    <text x="946" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#8C96AD">MAR 2025 – APR 2025</text>
+    <text x="100" y="46" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="12" fill="#B5BED4">Built a full-featured Library Management System (PHP &amp; React.js) with secure auth &amp; 50+ validated test datasets.</text>
+  </g>
+
+  <!-- Entry 3: Education -->
+  <g transform="translate(0, 238)">
+    <circle cx="45" cy="24" r="5.5" fill="#64748B" stroke="#0B0D14" stroke-width="2"/>
+    <rect x="78" y="0" width="890" height="54" rx="14" fill="url(#tlCard)" stroke="#232838" stroke-width="1.2"/>
+    <text x="100" y="25" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F4F6FB">B.Tech in Computer Science &amp; Engineering <tspan fill="#6E7891" font-weight="400">—</tspan> <tspan fill="#C7D2FE">SKFGI, Hooghly</tspan></text>
+    <text x="946" y="25" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#8C96AD">2021 – 2025</text>
+    <text x="100" y="43" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#8C96AD">Azure Essentials • GitHub Actions CI/CD • SQL Database Design &amp; Optimization (LinkedIn Learning)</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgC" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D1E1A"/>
+      <stop offset="100%" stop-color="#14131C"/>
+    </linearGradient>
+    <linearGradient id="bdC" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD3A8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F97338" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="fgC" x1="7" y1="10" x2="25" y2="23" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD3A8"/>
+      <stop offset="100%" stop-color="#F97338"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="8.5" fill="url(#bgC)" stroke="url(#bdC)" stroke-width="1.2"/>
+  <path d="M11 22h10.2a4.3 4.3 0 0 0 .7-8.54A6.2 6.2 0 0 0 10.1 12.2 4.9 4.9 0 0 0 11 22Z" fill="url(#fgC)" fill-opacity="0.92"/>
+  <path d="M13.5 17.6l1.8 1.8 3.6-3.8" stroke="#181214" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

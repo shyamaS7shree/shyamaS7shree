@@ -1,0 +1,41 @@
+<svg width="1000" height="128" viewBox="0 0 1000 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer wave banner">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4338CA" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#F97338" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97338" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FCD3A8" stop-opacity="0.28"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="1" y="1" width="998" height="126" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect width="1000" height="128" fill="#0B0D14"/>
+
+    <!-- Back Silk Wave (Slow) -->
+    <path d="M0 80 C200 44, 350 108, 500 74 C650 40, 820 102, 1000 68 L1000 128 L0 128 Z" fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0 80 C200 44, 350 108, 500 74 C650 40, 820 102, 1000 68 L1000 128 L0 128 Z;
+                M0 68 C180 104, 380 46, 520 80 C680 108, 840 44, 1000 76 L1000 128 L0 128 Z;
+                M0 80 C200 44, 350 108, 500 74 C650 40, 820 102, 1000 68 L1000 128 L0 128 Z"/>
+    </path>
+
+    <!-- Front Velvet Wave -->
+    <path d="M0 90 C220 112, 360 62, 540 88 C720 114, 860 66, 1000 86 L1000 128 L0 128 Z" fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0 90 C220 112, 360 62, 540 88 C720 114, 860 66, 1000 86 L1000 128 L0 128 Z;
+                M0 94 C240 64, 390 112, 560 82 C730 58, 870 106, 1000 90 L1000 128 L0 128 Z;
+                M0 90 C220 112, 360 62, 540 88 C720 114, 860 66, 1000 86 L1000 128 L0 128 Z"/>
+    </path>
+
+    <text x="500" y="36" text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="18" font-weight="700" fill="#F4F6FB">Let's build something reliable, scalable &amp; impactful.</text>
+    <text x="500" y="58" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#98A2B8" letter-spacing="0.8">SHYAMASHREE-DAS.VERCEL.APP  •  KOLKATA, INDIA</text>
+  </g>
+  <rect x="1" y="1" width="998" height="126" rx="16" fill="none" stroke="#232838" stroke-width="1.2"/>
+</svg>

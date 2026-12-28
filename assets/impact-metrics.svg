@@ -1,0 +1,89 @@
+<svg width="1000" height="156" viewBox="0 0 1000 156" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Engineering Impact Metrics">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131622"/>
+      <stop offset="100%" stop-color="#0C0E16"/>
+    </linearGradient>
+    <linearGradient id="amberBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97338"/>
+      <stop offset="100%" stop-color="#FCD3A8"/>
+    </linearGradient>
+    <linearGradient id="indigoBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#C7D2FE"/>
+    </linearGradient>
+    <linearGradient id="barShine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="b1"><rect x="20" y="118" width="142" height="4.5" rx="2.25"/></clipPath>
+    <clipPath id="b2"><rect x="20" y="118" width="156" height="4.5" rx="2.25"/></clipPath>
+    <clipPath id="b3"><rect x="20" y="118" width="194" height="4.5" rx="2.25"/></clipPath>
+    <clipPath id="b4"><rect x="20" y="118" width="152" height="4.5" rx="2.25"/></clipPath>
+  </defs>
+
+  <!-- Card 1: Report Processing Speed (Warm Amber) -->
+  <g transform="translate(0, 8)">
+    <rect width="236" height="140" rx="14" fill="url(#cardBg)" stroke="#232838" stroke-width="1.2"/>
+    <rect x="0" y="0" width="236" height="2.5" rx="1.25" fill="url(#amberBar)"/>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">REPORT PROCESSING</text>
+    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="38" font-weight="800" fill="#FFA574">45%<tspan font-size="16" font-weight="600" fill="#FCD3A8"> faster</tspan></text>
+    <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">WBSEDCL enterprise workflows</text>
+    <rect x="20" y="118" width="196" height="4.5" rx="2.25" fill="#1E2333"/>
+    <rect x="20" y="118" width="142" height="4.5" rx="2.25" fill="url(#amberBar)"/>
+    <g clip-path="url(#b1)">
+      <rect x="-30" y="118" width="46" height="4.5" fill="url(#barShine)">
+        <animate attributeName="x" values="-30;190" dur="3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- Card 2: SQL Query Performance (Cool Indigo) -->
+  <g transform="translate(254, 8)">
+    <rect width="236" height="140" rx="14" fill="url(#cardBg)" stroke="#232838" stroke-width="1.2"/>
+    <rect x="0" y="0" width="236" height="2.5" rx="1.25" fill="url(#indigoBar)"/>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">SQL OPTIMIZATION</text>
+    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="38" font-weight="800" fill="#A5B4FC">50%<tspan font-size="16" font-weight="600" fill="#C7D2FE"> boost</tspan></text>
+    <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">Query speed &amp; index tuning</text>
+    <rect x="20" y="118" width="196" height="4.5" rx="2.25" fill="#1E2333"/>
+    <rect x="20" y="118" width="156" height="4.5" rx="2.25" fill="url(#indigoBar)"/>
+    <g clip-path="url(#b2)">
+      <rect x="-30" y="118" width="46" height="4.5" fill="url(#barShine)">
+        <animate attributeName="x" values="-30;200" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- Card 3: System Reliability (Warm Amber) -->
+  <g transform="translate(508, 8)">
+    <rect width="236" height="140" rx="14" fill="url(#cardBg)" stroke="#232838" stroke-width="1.2"/>
+    <rect x="0" y="0" width="236" height="2.5" rx="1.25" fill="url(#amberBar)"/>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">SYSTEM RELIABILITY</text>
+    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="38" font-weight="800" fill="#F4F6FB">99.9%<tspan font-size="15" font-weight="600" fill="#FCD3A8"> up</tspan></text>
+    <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">70+ daily enterprise txns</text>
+    <rect x="20" y="118" width="196" height="4.5" rx="2.25" fill="#1E2333"/>
+    <rect x="20" y="118" width="194" height="4.5" rx="2.25" fill="url(#amberBar)"/>
+    <g clip-path="url(#b3)">
+      <rect x="-30" y="118" width="46" height="4.5" fill="url(#barShine)">
+        <animate attributeName="x" values="-30;230" dur="3s" begin="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- Card 4: Algorithmic Edge (Cool Indigo) -->
+  <g transform="translate(762, 8)">
+    <rect width="238" height="140" rx="14" fill="url(#cardBg)" stroke="#232838" stroke-width="1.2"/>
+    <rect x="0" y="0" width="238" height="2.5" rx="1.25" fill="url(#indigoBar)"/>
+    <text x="20" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#8C96AD" letter-spacing="0.9">ALGORITHMIC EDGE</text>
+    <text x="20" y="80" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="38" font-weight="800" fill="#F4F6FB">150+<tspan font-size="16" font-weight="600" fill="#A5B4FC"> DSA</tspan></text>
+    <text x="20" y="103" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="11.5" fill="#C4CCE0">LeetCode &amp; CodeChef solved</text>
+    <rect x="20" y="118" width="198" height="4.5" rx="2.25" fill="#1E2333"/>
+    <rect x="20" y="118" width="152" height="4.5" rx="2.25" fill="url(#indigoBar)"/>
+    <g clip-path="url(#b4)">
+      <rect x="-30" y="118" width="46" height="4.5" fill="url(#barShine)">
+        <animate attributeName="x" values="-30;195" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgG" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D2240"/>
+      <stop offset="100%" stop-color="#121420"/>
+    </linearGradient>
+    <linearGradient id="bdG" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="fgG" x1="7" y1="9" x2="25" y2="23" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7D2FE"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="8.5" fill="url(#bgG)" stroke="url(#bdG)" stroke-width="1.2"/>
+  <path d="M8.5 22a9.5 9.5 0 1 1 15 0" stroke="url(#fgG)" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M16 17.5L21 12" stroke="#E0E7FF" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="16" cy="18" r="2.2" fill="#818CF8"/>
+  <circle cx="11" cy="13.5" r="1" fill="#A5B4FC" fill-opacity="0.65"/>
+  <circle cx="16" cy="10.5" r="1" fill="#C7D2FE" fill-opacity="0.8"/>
+</svg>
