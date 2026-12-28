@@ -25,12 +25,12 @@
     <path d="M8 1.5l1.95 3.95 4.35.63-3.15 3.07.74 4.34L8 11.44l-3.89 2.05.74-4.34L1.7 6.08l4.35-.63L8 1.5z" stroke="#FFA574" stroke-width="1.35" stroke-linejoin="round" fill="none"/>
   </g>
   <text x="50" y="61" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#C4CCE0">Total Stars Earned:</text>
-  <text x="278" y="61" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F4F6FB">6</text>
+  <text x="278" y="61" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F4F6FB">2</text>
   <g transform="translate(26, 75)">
     <circle cx="8" cy="8" r="3" stroke="#818CF8" stroke-width="1.4" fill="none"/><path d="M1.5 8H5M11 8h3.5" stroke="#818CF8" stroke-width="1.4" stroke-linecap="round"/>
   </g>
   <text x="50" y="86" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#C4CCE0">Total Commits:</text>
-  <text x="278" y="86" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F4F6FB">40</text>
+  <text x="278" y="86" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F4F6FB">39</text>
   <g transform="translate(26, 100)">
     <circle cx="4.5" cy="3.8" r="1.8" stroke="#818CF8" stroke-width="1.35" fill="none"/><circle cx="4.5" cy="12.2" r="1.8" stroke="#818CF8" stroke-width="1.35" fill="none"/><circle cx="11.5" cy="12.2" r="1.8" stroke="#818CF8" stroke-width="1.35" fill="none"/><path d="M4.5 5.6v4.8M7.5 3.8h2a2 2 0 0 1 2 2v4.6" stroke="#818CF8" stroke-width="1.35" stroke-linecap="round" fill="none"/>
   </g>
@@ -45,7 +45,7 @@
     <path d="M3 2.8A1.8 1.8 0 0 1 4.8 1H13v12H4.8A1.8 1.8 0 0 0 3 14.8V2.8z" stroke="#818CF8" stroke-width="1.35" stroke-linejoin="round" fill="none"/><path d="M3 12.2A1.8 1.8 0 0 1 4.8 10.5H13" stroke="#818CF8" stroke-width="1.35" stroke-linecap="round"/>
   </g>
   <text x="50" y="161" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#C4CCE0">Public Repositories:</text>
-  <text x="278" y="161" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F4F6FB">13</text>
+  <text x="278" y="161" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F4F6FB">9</text>
 
   <!-- Rank Ring -->
   <g transform="translate(388, 100)">
