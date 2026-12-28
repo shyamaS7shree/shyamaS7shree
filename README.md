@@ -238,10 +238,10 @@ Software Engineer with **1.8+ years of production experience** designing, buildi
 <div align="center">
 
 <a href="https://github.com/shyamaS7shree">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=shyamaS7shree&show_icons=true&hide_border=true&bg_color=0B0D14&title_color=FFA574&icon_color=818CF8&text_color=C4CCE0&ring_color=F97338&include_all_commits=true&count_private=true&rank_icon=github" alt="Shyamashree's GitHub Stats" />
+  <img height="180" src="./assets/github-stats.svg" alt="Shyamashree's GitHub Stats" />
 </a>
 <a href="https://github.com/shyamaS7shree">
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shyamaS7shree&layout=compact&hide_border=true&bg_color=0B0D14&title_color=FFA574&text_color=C4CCE0&langs_count=8" alt="Top Languages" />
+  <img height="180" src="./assets/top-langs.svg" alt="Top Languages" />
 </a>
 
 <br /><br />
