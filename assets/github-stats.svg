@@ -30,7 +30,7 @@
     <circle cx="8" cy="8" r="3" stroke="#818CF8" stroke-width="1.4" fill="none"/><path d="M1.5 8H5M11 8h3.5" stroke="#818CF8" stroke-width="1.4" stroke-linecap="round"/>
   </g>
   <text x="50" y="86" font-family="Segoe UI, Inter, -apple-system, Arial, sans-serif" font-size="13" font-weight="500" fill="#C4CCE0">Total Commits:</text>
-  <text x="278" y="86" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F4F6FB">39</text>
+  <text x="278" y="86" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#F4F6FB">29</text>
   <g transform="translate(26, 100)">
     <circle cx="4.5" cy="3.8" r="1.8" stroke="#818CF8" stroke-width="1.35" fill="none"/><circle cx="4.5" cy="12.2" r="1.8" stroke="#818CF8" stroke-width="1.35" fill="none"/><circle cx="11.5" cy="12.2" r="1.8" stroke="#818CF8" stroke-width="1.35" fill="none"/><path d="M4.5 5.6v4.8M7.5 3.8h2a2 2 0 0 1 2 2v4.6" stroke="#818CF8" stroke-width="1.35" stroke-linecap="round" fill="none"/>
   </g>
@@ -58,5 +58,5 @@
     <text x="0" y="59" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#8C96AD" letter-spacing="0.8">RANK · 5 FOLLOWERS</text>
   </g>
 
-  <text x="26" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64708A">@shyamaS7shree · public GitHub activity</text>
+  <text x="26" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64708A">@shyamaS7shree · 12-month contributions</text>
 </svg>
