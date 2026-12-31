@@ -238,7 +238,7 @@ Software Engineer with **1.8+ years of production experience** designing, buildi
 <div align="center">
 
 <a href="https://github.com/shyamaS7shree">
-  <img height="180" src="./assets/github-stats.svg?v=4" alt="Shyamashree's GitHub Stats" />
+  <img height="180" src="./assets/github-stats.svg?v=5" alt="Shyamashree's GitHub Stats" />
 </a>
 <a href="https://github.com/shyamaS7shree">
   <img height="180" src="./assets/top-langs.svg?v=3" alt="Top Languages" />
